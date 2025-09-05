@@ -14,12 +14,18 @@ interface CreateDeliveryFormProps {
 }
 
 export function CreateDeliveryForm({ onSubmit, onCancel }: CreateDeliveryFormProps) {
-  const [formData, setFormData] = useState({
+  const [formData, setFormData] = useState<{
+    pickupLocation: string;
+    dropoffLocation: string;
+    itemDescription: string;
+    initialBounty: string;
+    urgency: 'low' | 'medium' | 'high';
+  }>({
     pickupLocation: '',
     dropoffLocation: '',
     itemDescription: '',
     initialBounty: '',
-    urgency: 'medium' as const,
+    urgency: 'medium',
   });
   
   const [isSubmitting, setIsSubmitting] = useState(false);
