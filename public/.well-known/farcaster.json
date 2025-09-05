@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "BaseDeliver",
+    "subtitle": "Built with Zara",
+    "description": "BaseDeliver is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://744931d408c14055a1ff5c6575ac1411-xdey.vercel.app",
+    "splashImageUrl": "https://744931d408c14055a1ff5c6575ac1411-xdey.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://744931d408c14055a1ff5c6575ac1411-xdey.vercel.app/image.png",
+    "tagline": "BaseDeliver",
+    "screenshotUrls": [
+      "https://744931d408c14055a1ff5c6575ac1411-xdey.vercel.app/screenshot.png",
+      "https://744931d408c14055a1ff5c6575ac1411-xdey.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://744931d408c14055a1ff5c6575ac1411-xdey.vercel.app/api/webhook"
+  }
+}
